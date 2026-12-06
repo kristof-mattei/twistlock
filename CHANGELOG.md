@@ -1,4 +1,26 @@
 <!-- header goes here -->
+## [0.13.1](https://github.com/kristof-mattei/twistlock/compare/v0.13.0..v0.13.1) - 2026-12-06
+
+### 🐛 Bug Fixes
+
+- *(ci)* Switch to actionlint fork by [Kristof Mattei](https://github.com/kristof-mattei) ([`e669acc`](https://github.com/kristof-mattei/twistlock/commit/e669acc6dcbba0980930f25e2926731b297a98ec))
+- *(ci)* Parallel upload by [Kristof Mattei](https://github.com/kristof-mattei) ([`af5bee5`](https://github.com/kristof-mattei/twistlock/commit/af5bee55339d6671c66962c8910c75e3fccf477c))
+- *(ci)* Run the Codecov.io uploads in separate parallel blocks by [Kristof Mattei](https://github.com/kristof-mattei) ([`4444865`](https://github.com/kristof-mattei/twistlock/commit/44448659bc5363d5fdd871c1b548577828b336a6))
+- *(ci)* Run the Codecov.io uploads in separate parallel blocks by [Kristof Mattei](https://github.com/kristof-mattei) ([`60adfde`](https://github.com/kristof-mattei/twistlock/commit/60adfdecdd9495107682f6483b12eb4ccbe3538a))
+- Use a comma instead of a dash in the startup header by [Kristof Mattei](https://github.com/kristof-mattei) ([`f762952`](https://github.com/kristof-mattei/twistlock/commit/f762952fdafa00f0a09d3e4f27b954da439436c0))
+- Correct qlty.sh action by [Kristof Mattei](https://github.com/kristof-mattei) ([`fd48928`](https://github.com/kristof-mattei/twistlock/commit/fd48928c9636c1f4caad9602c9f8f961e9792a2a))
+- Clear actionlint exceptions by [Kristof Mattei](https://github.com/kristof-mattei) ([`8096d68`](https://github.com/kristof-mattei/twistlock/commit/8096d686465dc00cb4c7f2fa47455d616afbe1cf))
+
+### ⚙️ Miscellaneous Tasks
+
+- Qlty.sh upload by [Kristof Mattei](https://github.com/kristof-mattei) ([`dd726ad`](https://github.com/kristof-mattei/twistlock/commit/dd726ad1e17d620bc479742483c528b46055365d))
+- Run the Windows Docker setup and test results upload in the background by [Kristof Mattei](https://github.com/kristof-mattei) ([`9a0f8f1`](https://github.com/kristof-mattei/twistlock/commit/9a0f8f16302e1cc24259dbe5c100b12481e5bca2))
+- Set up mold, the toolchain and sccache in parallel by [Kristof Mattei](https://github.com/kristof-mattei) ([`cdfecda`](https://github.com/kristof-mattei/twistlock/commit/cdfecda5e642ad739ae29efe5a55d76a9487992e))
+- Set up mold, the toolchain and sccache in parallel by [Kristof Mattei](https://github.com/kristof-mattei) ([`b4b0af5`](https://github.com/kristof-mattei/twistlock/commit/b4b0af5442b379ebaddb9a5eca15076bf84d47a4))
+- Run the setup steps of `deb-build` and `publish-crate` in parallel by [Kristof Mattei](https://github.com/kristof-mattei) ([`10d5fb5`](https://github.com/kristof-mattei/twistlock/commit/10d5fb5bbe56911aea704d8fec285f2ce5d49b74))
+- Lock actions by [Kristof Mattei](https://github.com/kristof-mattei) ([`c1b5320`](https://github.com/kristof-mattei/twistlock/commit/c1b53203d6d5f90e004b49b5172f674409d0b7f0))
+- Reword the `artipacked` ignore and zizmor token comments by [Kristof Mattei](https://github.com/kristof-mattei) ([`23ec59d`](https://github.com/kristof-mattei/twistlock/commit/23ec59d54df5c7b9ff49dd4f4233803427b94d71))
+- Run Windows steps sequentially by [Kristof Mattei](https://github.com/kristof-mattei) ([`523d54a`](https://github.com/kristof-mattei/twistlock/commit/523d54ab92d1c1d0527ecef3edf8a1a27bc84c0f))
 ## [0.13.0](https://github.com/kristof-mattei/twistlock/compare/v0.12.2..v0.13.0) - 2026-11-08
 
 ### 🚀 Features
