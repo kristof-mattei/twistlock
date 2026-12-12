@@ -1,82 +1,110 @@
 <!-- header goes here -->
+## [0.13.1](https://github.com/kristof-mattei/twistlock/compare/v0.13.0..v0.13.1) - 2026-12-12
+
+### 🐛 Bug Fixes
+
+- *(ci)* Switch to actionlint fork by [Kristof Mattei](https://github.com/kristof-mattei) in [#864](https://github.com/kristof-mattei/twistlock/pull/864) ([`e669acc`](https://github.com/kristof-mattei/twistlock/commit/e669acc6dcbba0980930f25e2926731b297a98ec))
+- *(ci)* Parallel upload by [Kristof Mattei](https://github.com/kristof-mattei) in [#864](https://github.com/kristof-mattei/twistlock/pull/864) ([`af5bee5`](https://github.com/kristof-mattei/twistlock/commit/af5bee55339d6671c66962c8910c75e3fccf477c))
+- *(ci)* Run the Codecov.io uploads in separate parallel blocks by [Kristof Mattei](https://github.com/kristof-mattei) in [#865](https://github.com/kristof-mattei/twistlock/pull/865) ([`4444865`](https://github.com/kristof-mattei/twistlock/commit/44448659bc5363d5fdd871c1b548577828b336a6))
+- *(ci)* Run the Codecov.io uploads in separate parallel blocks by [Kristof Mattei](https://github.com/kristof-mattei) in [#866](https://github.com/kristof-mattei/twistlock/pull/866) ([`60adfde`](https://github.com/kristof-mattei/twistlock/commit/60adfdecdd9495107682f6483b12eb4ccbe3538a))
+- *(deps)* Replace `mimalloc` with `mimalloc3` for mimalloc v3.7.2 by [Kristof Mattei](https://github.com/kristof-mattei) in [#955](https://github.com/kristof-mattei/twistlock/pull/955) ([`5d30aa7`](https://github.com/kristof-mattei/twistlock/commit/5d30aa7fd402d0a444607aec3e1ce92bd0910494))
+- Use a comma instead of a dash in the startup header by [Kristof Mattei](https://github.com/kristof-mattei) in [#859](https://github.com/kristof-mattei/twistlock/pull/859) ([`f762952`](https://github.com/kristof-mattei/twistlock/commit/f762952fdafa00f0a09d3e4f27b954da439436c0))
+- Correct qlty.sh action by [Kristof Mattei](https://github.com/kristof-mattei) in [#862](https://github.com/kristof-mattei/twistlock/pull/862) ([`fd48928`](https://github.com/kristof-mattei/twistlock/commit/fd48928c9636c1f4caad9602c9f8f961e9792a2a))
+- Clear actionlint exceptions by [Kristof Mattei](https://github.com/kristof-mattei) in [#864](https://github.com/kristof-mattei/twistlock/pull/864) ([`8096d68`](https://github.com/kristof-mattei/twistlock/commit/8096d686465dc00cb4c7f2fa47455d616afbe1cf))
+
+### ⚙️ Miscellaneous Tasks
+
+- *(release)* Link the PR of each changelog and ballot entry by [Kristof Mattei](https://github.com/kristof-mattei) in [#960](https://github.com/kristof-mattei/twistlock/pull/960) ([`b78e86e`](https://github.com/kristof-mattei/twistlock/commit/b78e86ebb16c5a85983e409c85feea6013321731))
+- *(release)* Request only the PR number of each commit by [Kristof Mattei](https://github.com/kristof-mattei) in [#961](https://github.com/kristof-mattei/twistlock/pull/961) ([`45ea4f0`](https://github.com/kristof-mattei/twistlock/commit/45ea4f095cdb715e6eca49f173054c6b7e15073c))
+- *(release)* Batch the PR number lookups with `xargs` by [Kristof Mattei](https://github.com/kristof-mattei) in [#962](https://github.com/kristof-mattei/twistlock/pull/962) ([`babe4b5`](https://github.com/kristof-mattei/twistlock/commit/babe4b544bd67bda439d527d1bcf5fa1708e877f))
+- Qlty.sh upload by [Kristof Mattei](https://github.com/kristof-mattei) in [#861](https://github.com/kristof-mattei/twistlock/pull/861) ([`dd726ad`](https://github.com/kristof-mattei/twistlock/commit/dd726ad1e17d620bc479742483c528b46055365d))
+- Run the Windows Docker setup and test results upload in the background by [Kristof Mattei](https://github.com/kristof-mattei) in [#867](https://github.com/kristof-mattei/twistlock/pull/867) ([`9a0f8f1`](https://github.com/kristof-mattei/twistlock/commit/9a0f8f16302e1cc24259dbe5c100b12481e5bca2))
+- Set up mold, the toolchain and sccache in parallel by [Kristof Mattei](https://github.com/kristof-mattei) in [#869](https://github.com/kristof-mattei/twistlock/pull/869) ([`cdfecda`](https://github.com/kristof-mattei/twistlock/commit/cdfecda5e642ad739ae29efe5a55d76a9487992e))
+- Set up mold, the toolchain and sccache in parallel by [Kristof Mattei](https://github.com/kristof-mattei) in [#905](https://github.com/kristof-mattei/twistlock/pull/905) ([`b4b0af5`](https://github.com/kristof-mattei/twistlock/commit/b4b0af5442b379ebaddb9a5eca15076bf84d47a4))
+- Run the setup steps of `deb-build` and `publish-crate` in parallel by [Kristof Mattei](https://github.com/kristof-mattei) in [#905](https://github.com/kristof-mattei/twistlock/pull/905) ([`10d5fb5`](https://github.com/kristof-mattei/twistlock/commit/10d5fb5bbe56911aea704d8fec285f2ce5d49b74))
+- Lock actions by [Kristof Mattei](https://github.com/kristof-mattei) in [#913](https://github.com/kristof-mattei/twistlock/pull/913) ([`c1b5320`](https://github.com/kristof-mattei/twistlock/commit/c1b53203d6d5f90e004b49b5172f674409d0b7f0))
+- Reword the `artipacked` ignore and zizmor token comments by [Kristof Mattei](https://github.com/kristof-mattei) in [#913](https://github.com/kristof-mattei/twistlock/pull/913) ([`23ec59d`](https://github.com/kristof-mattei/twistlock/commit/23ec59d54df5c7b9ff49dd4f4233803427b94d71))
+- Run Windows steps sequentially by [Kristof Mattei](https://github.com/kristof-mattei) in [#922](https://github.com/kristof-mattei/twistlock/pull/922) ([`523d54a`](https://github.com/kristof-mattei/twistlock/commit/523d54ab92d1c1d0527ecef3edf8a1a27bc84c0f))
+- Newline by [Kristof Mattei](https://github.com/kristof-mattei) in [#960](https://github.com/kristof-mattei/twistlock/pull/960) ([`0e7aa25`](https://github.com/kristof-mattei/twistlock/commit/0e7aa257aeeb56d3ca4701c243b7f42ae7110444))
+- Use the `tar` v8 option name `onEntry` by [Kristof Mattei](https://github.com/kristof-mattei) in [#961](https://github.com/kristof-mattei/twistlock/pull/961) ([`40cfd7c`](https://github.com/kristof-mattei/twistlock/commit/40cfd7c2c783c122271107bc5f8980681a2b1b47))
 ## [0.13.0](https://github.com/kristof-mattei/twistlock/compare/v0.12.2..v0.13.0) - 2026-11-08
 
 ### 🚀 Features
 
-- Add `SECURITY.md` to explain our policy by [Kristof Mattei](https://github.com/kristof-mattei) ([`3432f0f`](https://github.com/kristof-mattei/twistlock/commit/3432f0ff78a7a8b9e16a863af08f514abe954024))
+- Add `SECURITY.md` to explain our policy by [Kristof Mattei](https://github.com/kristof-mattei) in [#837](https://github.com/kristof-mattei/twistlock/pull/837) ([`3432f0f`](https://github.com/kristof-mattei/twistlock/commit/3432f0ff78a7a8b9e16a863af08f514abe954024))
 
 ### 🐛 Bug Fixes
 
-- *(ci)* Re-enable zizmore ref-pin, now that zizmor supports actions-lock by [Kristof Mattei](https://github.com/kristof-mattei) ([`471d815`](https://github.com/kristof-mattei/twistlock/commit/471d815fe58c37310aabf030769ccbbb4a48d631))
-- *(docker)* Restore `docker-clean` and clear the apt lists in build stages by [Kristof Mattei](https://github.com/kristof-mattei) ([`ef0a0a4`](https://github.com/kristof-mattei/twistlock/commit/ef0a0a42bb7090fe532f65183fe115ee0ba00a1f))
+- *(ci)* Re-enable zizmore ref-pin, now that zizmor supports actions-lock by [Kristof Mattei](https://github.com/kristof-mattei) in [#833](https://github.com/kristof-mattei/twistlock/pull/833) ([`471d815`](https://github.com/kristof-mattei/twistlock/commit/471d815fe58c37310aabf030769ccbbb4a48d631))
+- *(docker)* Restore `docker-clean` and clear the apt lists in build stages by [Kristof Mattei](https://github.com/kristof-mattei) in [#848](https://github.com/kristof-mattei/twistlock/pull/848) ([`ef0a0a4`](https://github.com/kristof-mattei/twistlock/commit/ef0a0a42bb7090fe532f65183fe115ee0ba00a1f))
 
 ### 📚 Documentation
 
-- Rewrite narrating and hard-wrapped comments by [Kristof Mattei](https://github.com/kristof-mattei) ([`4c4488c`](https://github.com/kristof-mattei/twistlock/commit/4c4488c9bd01ee491a771f582c493fcae855204b))
-- Add crate-level docs with a usage example by [Kristof Mattei](https://github.com/kristof-mattei) ([`64f1244`](https://github.com/kristof-mattei/twistlock/commit/64f1244a37bffbc3db0cf02e964871bbed4e0260))
+- Rewrite narrating and hard-wrapped comments by [Kristof Mattei](https://github.com/kristof-mattei) in [#843](https://github.com/kristof-mattei/twistlock/pull/843) ([`4c4488c`](https://github.com/kristof-mattei/twistlock/commit/4c4488c9bd01ee491a771f582c493fcae855204b))
+- Add crate-level docs with a usage example by [Kristof Mattei](https://github.com/kristof-mattei) in [#855](https://github.com/kristof-mattei/twistlock/pull/855) ([`64f1244`](https://github.com/kristof-mattei/twistlock/commit/64f1244a37bffbc3db0cf02e964871bbed4e0260))
 
 ### 🎨 Styling
 
-- *(docker)* Quote `${TARGET}` and `${APPLICATION_NAME}` in `RUN` instructions by [Kristof Mattei](https://github.com/kristof-mattei) ([`11eab77`](https://github.com/kristof-mattei/twistlock/commit/11eab77be3ab09c087d326f937540367eb751748))
+- *(docker)* Quote `${TARGET}` and `${APPLICATION_NAME}` in `RUN` instructions by [Kristof Mattei](https://github.com/kristof-mattei) in [#848](https://github.com/kristof-mattei/twistlock/pull/848) ([`11eab77`](https://github.com/kristof-mattei/twistlock/commit/11eab77be3ab09c087d326f937540367eb751748))
 
 ### ⚙️ Miscellaneous Tasks
 
-- *(release)* Show the author's full name in changelog entries by [Kristof Mattei](https://github.com/kristof-mattei) ([`b10d44c`](https://github.com/kristof-mattei/twistlock/commit/b10d44c0a2c2532cd14906055a86f446be0783b8))
-- *(release)* Show the author's name on commits without a GitHub account by [Kristof Mattei](https://github.com/kristof-mattei) ([`5f04f16`](https://github.com/kristof-mattei/twistlock/commit/5f04f16dc10a83945789cb1a54bb23bf6e5cd866))
-- *(release)* Escape Markdown in changelog author names by [Kristof Mattei](https://github.com/kristof-mattei) ([`f0a0080`](https://github.com/kristof-mattei/twistlock/commit/f0a00802c78ed7dd2cf95324e35790aae9f3f822))
-- Use the shared Qlty source from `qlty-config` by [Kristof Mattei](https://github.com/kristof-mattei) ([`222c681`](https://github.com/kristof-mattei/twistlock/commit/222c68110b2e908f821d3b40b76b88c3d050e643))
-- Record nightly-only `implicit_provenance_casts` lint by [Kristof Mattei](https://github.com/kristof-mattei) ([`a051591`](https://github.com/kristof-mattei/twistlock/commit/a051591df2161a987760a081cbc77254f341ad2c))
-- Link the documentation on crates.io to docs.rs by [Kristof Mattei](https://github.com/kristof-mattei) ([`8196ca6`](https://github.com/kristof-mattei/twistlock/commit/8196ca6e17c5a2711bb7ca20ad8a104fa7dfb4df))
+- *(release)* Show the author's full name in changelog entries by [Kristof Mattei](https://github.com/kristof-mattei) in [#853](https://github.com/kristof-mattei/twistlock/pull/853) ([`b10d44c`](https://github.com/kristof-mattei/twistlock/commit/b10d44c0a2c2532cd14906055a86f446be0783b8))
+- *(release)* Show the author's name on commits without a GitHub account by [Kristof Mattei](https://github.com/kristof-mattei) in [#853](https://github.com/kristof-mattei/twistlock/pull/853) ([`5f04f16`](https://github.com/kristof-mattei/twistlock/commit/5f04f16dc10a83945789cb1a54bb23bf6e5cd866))
+- *(release)* Escape Markdown in changelog author names by [Kristof Mattei](https://github.com/kristof-mattei) in [#853](https://github.com/kristof-mattei/twistlock/pull/853) ([`f0a0080`](https://github.com/kristof-mattei/twistlock/commit/f0a00802c78ed7dd2cf95324e35790aae9f3f822))
+- Use the shared Qlty source from `qlty-config` by [Kristof Mattei](https://github.com/kristof-mattei) in [#850](https://github.com/kristof-mattei/twistlock/pull/850) ([`222c681`](https://github.com/kristof-mattei/twistlock/commit/222c68110b2e908f821d3b40b76b88c3d050e643))
+- Record nightly-only `implicit_provenance_casts` lint by [Kristof Mattei](https://github.com/kristof-mattei) in [#851](https://github.com/kristof-mattei/twistlock/pull/851) ([`a051591`](https://github.com/kristof-mattei/twistlock/commit/a051591df2161a987760a081cbc77254f341ad2c))
+- Link the documentation on crates.io to docs.rs by [Kristof Mattei](https://github.com/kristof-mattei) in [#856](https://github.com/kristof-mattei/twistlock/pull/856) ([`8196ca6`](https://github.com/kristof-mattei/twistlock/commit/8196ca6e17c5a2711bb7ca20ad8a104fa7dfb4df))
 
 ### 💼 Other
 
-- *(docker)* Declare `ARG TARGET` in `rust-cargo-build` by [Kristof Mattei](https://github.com/kristof-mattei) ([`39704b1`](https://github.com/kristof-mattei/twistlock/commit/39704b141237d7c46d5270cdf9c07594ed8b97e1))
+- *(docker)* Declare `ARG TARGET` in `rust-cargo-build` by [Kristof Mattei](https://github.com/kristof-mattei) in [#850](https://github.com/kristof-mattei/twistlock/pull/850) ([`39704b1`](https://github.com/kristof-mattei/twistlock/commit/39704b141237d7c46d5270cdf9c07594ed8b97e1))
 ## [0.12.2](https://github.com/kristof-mattei/twistlock/compare/v0.12.1..v0.12.2) - 2026-11-03
 
 ### 🐛 Bug Fixes
 
-- *(filters)* Send `is_task` as the `is-task` filter by [Kristof Mattei](https://github.com/kristof-mattei) ([`deca1cf`](https://github.com/kristof-mattei/twistlock/commit/deca1cf6b7bab205febefafdcb8932098bad35ce))
+- *(filters)* Send `is_task` as the `is-task` filter by [Kristof Mattei](https://github.com/kristof-mattei) in [#810](https://github.com/kristof-mattei/twistlock/pull/810) ([`deca1cf`](https://github.com/kristof-mattei/twistlock/commit/deca1cf6b7bab205febefafdcb8932098bad35ce))
 
 ### 🚜 Refactor
 
-- *(filters)* Serialize filter values with `collect_seq` by [Kristof Mattei](https://github.com/kristof-mattei) ([`c9a4c77`](https://github.com/kristof-mattei/twistlock/commit/c9a4c772d7c94b09eb7a8b14aeec5c5a33b9b7fb))
-- *(models)* Deserialize container names without a hand-written visitor by [Kristof Mattei](https://github.com/kristof-mattei) ([`c907e35`](https://github.com/kristof-mattei/twistlock/commit/c907e358f4fbd32a404b44a1afdc9ab50bb1c7ab))
+- *(filters)* Serialize filter values with `collect_seq` by [Kristof Mattei](https://github.com/kristof-mattei) in [#814](https://github.com/kristof-mattei/twistlock/pull/814) ([`c9a4c77`](https://github.com/kristof-mattei/twistlock/commit/c9a4c772d7c94b09eb7a8b14aeec5c5a33b9b7fb))
+- *(models)* Deserialize container names without a hand-written visitor by [Kristof Mattei](https://github.com/kristof-mattei) in [#811](https://github.com/kristof-mattei/twistlock/pull/811) ([`c907e35`](https://github.com/kristof-mattei/twistlock/commit/c907e358f4fbd32a404b44a1afdc9ab50bb1c7ab))
 
 ### 🧪 Testing
 
-- *(client)* Cover the `Buffer leftover` trace event by [Kristof Mattei](https://github.com/kristof-mattei) ([`1926c95`](https://github.com/kristof-mattei/twistlock/commit/1926c9540f8e13a3e237c51512898564ed3569bf))
-- *(client)* Reach a remote daemon through the environment proxy by [Kristof Mattei](https://github.com/kristof-mattei) ([`00f1339`](https://github.com/kristof-mattei/twistlock/commit/00f1339ec6832e8f625d66520654536cdc68af4d))
-- *(config)* Cover `with_tls` on a named pipe by [Kristof Mattei](https://github.com/kristof-mattei) ([`670ae22`](https://github.com/kristof-mattei/twistlock/commit/670ae22f829d03fc6860e66c4ddce1f8a82e4d23))
-- *(config)* Cover a TCP address without a host by [Kristof Mattei](https://github.com/kristof-mattei) ([`d14471d`](https://github.com/kristof-mattei/twistlock/commit/d14471da121e59a07f04aa30531e603f2f5290a3))
-- *(filters)* Pin `None` serializing as an empty array by [Kristof Mattei](https://github.com/kristof-mattei) ([`3499cda`](https://github.com/kristof-mattei/twistlock/commit/3499cdaca6342c83882ba04bed9c85ccf44fd7f0))
-- *(models)* Cover the `ContainerSummary` accessors by [Kristof Mattei](https://github.com/kristof-mattei) ([`48525d4`](https://github.com/kristof-mattei/twistlock/commit/48525d4637ce065efb82c33950890d7588bef605))
-- *(models)* Cover `Display` for `ContainerId` and `NetworkId` by [Kristof Mattei](https://github.com/kristof-mattei) ([`4ff4b64`](https://github.com/kristof-mattei/twistlock/commit/4ff4b64ea915aad200a3df42d8e4df51d1fa8acc))
-- Cover the filter wire strings, a successful restart, an inspect error, trailers and the default socket by [Kristof Mattei](https://github.com/kristof-mattei) ([`36eb198`](https://github.com/kristof-mattei/twistlock/commit/36eb19808215d9665193af84d4af453ec571323c))
+- *(client)* Cover the `Buffer leftover` trace event by [Kristof Mattei](https://github.com/kristof-mattei) in [#816](https://github.com/kristof-mattei/twistlock/pull/816) ([`1926c95`](https://github.com/kristof-mattei/twistlock/commit/1926c9540f8e13a3e237c51512898564ed3569bf))
+- *(client)* Reach a remote daemon through the environment proxy by [Kristof Mattei](https://github.com/kristof-mattei) in [#821](https://github.com/kristof-mattei/twistlock/pull/821) ([`00f1339`](https://github.com/kristof-mattei/twistlock/commit/00f1339ec6832e8f625d66520654536cdc68af4d))
+- *(config)* Cover `with_tls` on a named pipe by [Kristof Mattei](https://github.com/kristof-mattei) in [#813](https://github.com/kristof-mattei/twistlock/pull/813) ([`670ae22`](https://github.com/kristof-mattei/twistlock/commit/670ae22f829d03fc6860e66c4ddce1f8a82e4d23))
+- *(config)* Cover a TCP address without a host by [Kristof Mattei](https://github.com/kristof-mattei) in [#824](https://github.com/kristof-mattei/twistlock/pull/824) ([`d14471d`](https://github.com/kristof-mattei/twistlock/commit/d14471da121e59a07f04aa30531e603f2f5290a3))
+- *(filters)* Pin `None` serializing as an empty array by [Kristof Mattei](https://github.com/kristof-mattei) in [#814](https://github.com/kristof-mattei/twistlock/pull/814) ([`3499cda`](https://github.com/kristof-mattei/twistlock/commit/3499cdaca6342c83882ba04bed9c85ccf44fd7f0))
+- *(models)* Cover the `ContainerSummary` accessors by [Kristof Mattei](https://github.com/kristof-mattei) in [#815](https://github.com/kristof-mattei/twistlock/pull/815) ([`48525d4`](https://github.com/kristof-mattei/twistlock/commit/48525d4637ce065efb82c33950890d7588bef605))
+- *(models)* Cover `Display` for `ContainerId` and `NetworkId` by [Kristof Mattei](https://github.com/kristof-mattei) in [#812](https://github.com/kristof-mattei/twistlock/pull/812) ([`4ff4b64`](https://github.com/kristof-mattei/twistlock/commit/4ff4b64ea915aad200a3df42d8e4df51d1fa8acc))
+- Cover the filter wire strings, a successful restart, an inspect error, trailers and the default socket by [Kristof Mattei](https://github.com/kristof-mattei) in [#809](https://github.com/kristof-mattei/twistlock/pull/809) ([`36eb198`](https://github.com/kristof-mattei/twistlock/commit/36eb19808215d9665193af84d4af453ec571323c))
 
 ### ⚙️ Miscellaneous Tasks
 
-- Start the Docker service before the Windows real daemon tests by [Kristof Mattei](https://github.com/kristof-mattei) ([`399866e`](https://github.com/kristof-mattei/twistlock/commit/399866efa73010ee59ddf4e338a1512ecb046298))
-- Report container layer sizes to Codecov bundle analysis by [Kristof Mattei](https://github.com/kristof-mattei) ([`dd9a929`](https://github.com/kristof-mattei/twistlock/commit/dd9a929b110c40a34242f2e12b6c54ae49fd9782))
-- Make `report-container-size.js` pass oxlint by [Kristof Mattei](https://github.com/kristof-mattei) ([`f704727`](https://github.com/kristof-mattei/twistlock/commit/f704727f63c6ac16ed7cff7dfa8ba91af1440549))
-- Drop duplicate fork checks from `docker-attest` and rewrite job condition comments by [Kristof Mattei](https://github.com/kristof-mattei) ([`8e57c97`](https://github.com/kristof-mattei/twistlock/commit/8e57c97652f7409476f84c885c6ab52b074d064e))
+- Start the Docker service before the Windows real daemon tests by [Kristof Mattei](https://github.com/kristof-mattei) in [#817](https://github.com/kristof-mattei/twistlock/pull/817) ([`399866e`](https://github.com/kristof-mattei/twistlock/commit/399866efa73010ee59ddf4e338a1512ecb046298))
+- Report container layer sizes to Codecov bundle analysis by [Kristof Mattei](https://github.com/kristof-mattei) in [#818](https://github.com/kristof-mattei/twistlock/pull/818) ([`dd9a929`](https://github.com/kristof-mattei/twistlock/commit/dd9a929b110c40a34242f2e12b6c54ae49fd9782))
+- Make `report-container-size.js` pass oxlint by [Kristof Mattei](https://github.com/kristof-mattei) in [#820](https://github.com/kristof-mattei/twistlock/pull/820) ([`f704727`](https://github.com/kristof-mattei/twistlock/commit/f704727f63c6ac16ed7cff7dfa8ba91af1440549))
+- Drop duplicate fork checks from `docker-attest` and rewrite job condition comments by [Kristof Mattei](https://github.com/kristof-mattei) in [#820](https://github.com/kristof-mattei/twistlock/pull/820) ([`8e57c97`](https://github.com/kristof-mattei/twistlock/commit/8e57c97652f7409476f84c885c6ab52b074d064e))
 ## [0.12.1](https://github.com/kristof-mattei/twistlock/compare/v0.12.0..v0.12.1) - 2026-11-02
 
 ### 🐛 Bug Fixes
 
-- *(client)* Retry a request on a busy Windows named pipe by [Kristof Mattei](https://github.com/kristof-mattei) ([`e7b195d`](https://github.com/kristof-mattei/twistlock/commit/e7b195d2ba81f32acb4d6c97e5a584d4edc8c3fa))
+- *(client)* Retry a request on a busy Windows named pipe by [Kristof Mattei](https://github.com/kristof-mattei) in [#806](https://github.com/kristof-mattei/twistlock/pull/806) ([`e7b195d`](https://github.com/kristof-mattei/twistlock/commit/e7b195d2ba81f32acb4d6c97e5a584d4edc8c3fa))
 
 ### 🧪 Testing
 
-- Send a request over a named pipe by [Kristof Mattei](https://github.com/kristof-mattei) ([`3a9e962`](https://github.com/kristof-mattei/twistlock/commit/3a9e962bdd0974d291ea8827ed6a460415b10b3c))
-- Run the client against a real Docker daemon by [Kristof Mattei](https://github.com/kristof-mattei) ([`083e742`](https://github.com/kristof-mattei/twistlock/commit/083e742dac184f6e1adcf13173d30f3577bcfa96))
-- Stop asserting dockerd's error message and restart result by [Kristof Mattei](https://github.com/kristof-mattei) ([`1b8b668`](https://github.com/kristof-mattei/twistlock/commit/1b8b668db6deb982fdf557723c424860cb88be09))
-- Run the real daemon tests on Windows by [Kristof Mattei](https://github.com/kristof-mattei) ([`5ed5bda`](https://github.com/kristof-mattei/twistlock/commit/5ed5bda2797c56c2e596952b9a90d6211aa7e2dd))
+- Send a request over a named pipe by [Kristof Mattei](https://github.com/kristof-mattei) in [#801](https://github.com/kristof-mattei/twistlock/pull/801) ([`3a9e962`](https://github.com/kristof-mattei/twistlock/commit/3a9e962bdd0974d291ea8827ed6a460415b10b3c))
+- Run the client against a real Docker daemon by [Kristof Mattei](https://github.com/kristof-mattei) in [#802](https://github.com/kristof-mattei/twistlock/pull/802) ([`083e742`](https://github.com/kristof-mattei/twistlock/commit/083e742dac184f6e1adcf13173d30f3577bcfa96))
+- Stop asserting dockerd's error message and restart result by [Kristof Mattei](https://github.com/kristof-mattei) in [#803](https://github.com/kristof-mattei/twistlock/pull/803) ([`1b8b668`](https://github.com/kristof-mattei/twistlock/commit/1b8b668db6deb982fdf557723c424860cb88be09))
+- Run the real daemon tests on Windows by [Kristof Mattei](https://github.com/kristof-mattei) in [#804](https://github.com/kristof-mattei/twistlock/pull/804) ([`5ed5bda`](https://github.com/kristof-mattei/twistlock/commit/5ed5bda2797c56c2e596952b9a90d6211aa7e2dd))
 ## [0.12.0](https://github.com/kristof-mattei/twistlock/compare/v0.11.0..v0.12.0) - 2026-11-01
 
 ### ⚠️ Breaking Changes
 
-- *(models)* Validate `ContainerRef` against Docker's naming rules and percent-encode `NetworkRef` by [Kristof Mattei](https://github.com/kristof-mattei) ([`86bfb81`](https://github.com/kristof-mattei/twistlock/commit/86bfb814d8ac91296da8b46bdd4fb25116b43bcb))
-- *(client)* Return `Query` and `Subscribe` from the list, inspect and event calls, with an opt-in `timeout` by [Kristof Mattei](https://github.com/kristof-mattei) ([`203a31b`](https://github.com/kristof-mattei/twistlock/commit/203a31b8553d2e73018758edce896e455205748f))
+- *(models)* Validate `ContainerRef` against Docker's naming rules and percent-encode `NetworkRef` by [Kristof Mattei](https://github.com/kristof-mattei) in [#789](https://github.com/kristof-mattei/twistlock/pull/789) ([`86bfb81`](https://github.com/kristof-mattei/twistlock/commit/86bfb814d8ac91296da8b46bdd4fb25116b43bcb))
+- *(client)* Return `Query` and `Subscribe` from the list, inspect and event calls, with an opt-in `timeout` by [Kristof Mattei](https://github.com/kristof-mattei) in [#797](https://github.com/kristof-mattei/twistlock/pull/797) ([`203a31b`](https://github.com/kristof-mattei/twistlock/commit/203a31b8553d2e73018758edce896e455205748f))
 
   `list_containers`, `inspect_container`, `list_networks`, `inspect_network` and `subscribe_events` return a `Query` or a `Subscribe` instead of a future, and `TransportError` has a new `Timeout` variant. To send a request, call `.send().await`. To limit the request, call `.timeout(limit)` first:
 
@@ -90,43 +118,43 @@
 
 ### 📚 Documentation
 
-- *(client)* Explain when the `restart_container` future resolves by [Kristof Mattei](https://github.com/kristof-mattei) ([`9d6b7bd`](https://github.com/kristof-mattei/twistlock/commit/9d6b7bd189b1549b3684dd0a4a13aaccc1b422bc))
-- *(endpoint)* Describe statuses as handled or unhandled instead of accepted by [Kristof Mattei](https://github.com/kristof-mattei) ([`c7a5f81`](https://github.com/kristof-mattei/twistlock/commit/c7a5f81c8c46d49836aa6508cb5dddf150a76182))
-- Declare Docker Engine 25.0 as the minimum version by [Kristof Mattei](https://github.com/kristof-mattei) ([`45b4ce2`](https://github.com/kristof-mattei/twistlock/commit/45b4ce248ef6ae1954b1c45c055131e43ee96554))
-- Replace human verbs for the daemon, the client and a chunk with technical ones by [Kristof Mattei](https://github.com/kristof-mattei) ([`62dd699`](https://github.com/kristof-mattei/twistlock/commit/62dd6995332c9f65e0756c5f0b8c5fceac04351c))
+- *(client)* Explain when the `restart_container` future resolves by [Kristof Mattei](https://github.com/kristof-mattei) in [#785](https://github.com/kristof-mattei/twistlock/pull/785) ([`9d6b7bd`](https://github.com/kristof-mattei/twistlock/commit/9d6b7bd189b1549b3684dd0a4a13aaccc1b422bc))
+- *(endpoint)* Describe statuses as handled or unhandled instead of accepted by [Kristof Mattei](https://github.com/kristof-mattei) in [#793](https://github.com/kristof-mattei/twistlock/pull/793) ([`c7a5f81`](https://github.com/kristof-mattei/twistlock/commit/c7a5f81c8c46d49836aa6508cb5dddf150a76182))
+- Declare Docker Engine 25.0 as the minimum version by [Kristof Mattei](https://github.com/kristof-mattei) in [#786](https://github.com/kristof-mattei/twistlock/pull/786) ([`45b4ce2`](https://github.com/kristof-mattei/twistlock/commit/45b4ce248ef6ae1954b1c45c055131e43ee96554))
+- Replace human verbs for the daemon, the client and a chunk with technical ones by [Kristof Mattei](https://github.com/kristof-mattei) in [#795](https://github.com/kristof-mattei/twistlock/pull/795) ([`62dd699`](https://github.com/kristof-mattei/twistlock/commit/62dd6995332c9f65e0756c5f0b8c5fceac04351c))
 
 ### ⚡ Performance
 
-- Remove the redundant workspace build from `Dockerfile` by [Kristof Mattei](https://github.com/kristof-mattei) ([`23c6dc3`](https://github.com/kristof-mattei/twistlock/commit/23c6dc32e5e06e82e0129b22eb99221233fd73cb))
+- Remove the redundant workspace build from `Dockerfile` by [Kristof Mattei](https://github.com/kristof-mattei) in [#784](https://github.com/kristof-mattei/twistlock/pull/784) ([`23c6dc3`](https://github.com/kristof-mattei/twistlock/commit/23c6dc32e5e06e82e0129b22eb99221233fd73cb))
 
 ### 🚜 Refactor
 
-- *(endpoint)* Share the default `accepts` rule with `subscribe_events` by [Kristof Mattei](https://github.com/kristof-mattei) ([`c65837d`](https://github.com/kristof-mattei/twistlock/commit/c65837d5daaf04456ff2545c4f7dcacf0f5ed69f))
-- *(endpoint)* Merge `accepts` into `parse_response` and add `parse_json` by [Kristof Mattei](https://github.com/kristof-mattei) ([`8e68ac5`](https://github.com/kristof-mattei/twistlock/commit/8e68ac5407c8dcbba94b6137636baf94bfe41a0e))
-- *(endpoints)* Make `RestartRequest` an alias of `StopRequest` by [Kristof Mattei](https://github.com/kristof-mattei) ([`1e40fc1`](https://github.com/kristof-mattei/twistlock/commit/1e40fc167006d75e8ca4dbbcb32ca81ec0ab2736))
+- *(endpoint)* Share the default `accepts` rule with `subscribe_events` by [Kristof Mattei](https://github.com/kristof-mattei) in [#788](https://github.com/kristof-mattei/twistlock/pull/788) ([`c65837d`](https://github.com/kristof-mattei/twistlock/commit/c65837d5daaf04456ff2545c4f7dcacf0f5ed69f))
+- *(endpoint)* Merge `accepts` into `parse_response` and add `parse_json` by [Kristof Mattei](https://github.com/kristof-mattei) in [#792](https://github.com/kristof-mattei/twistlock/pull/792) ([`8e68ac5`](https://github.com/kristof-mattei/twistlock/commit/8e68ac5407c8dcbba94b6137636baf94bfe41a0e))
+- *(endpoints)* Make `RestartRequest` an alias of `StopRequest` by [Kristof Mattei](https://github.com/kristof-mattei) in [#790](https://github.com/kristof-mattei/twistlock/pull/790) ([`1e40fc1`](https://github.com/kristof-mattei/twistlock/commit/1e40fc167006d75e8ca4dbbcb32ca81ec0ab2736))
 
 ### 🧪 Testing
 
-- *(client)* `Client::call` maps an `ErrorResponse` to `ApiEndpointCallError::Daemon` by [Kristof Mattei](https://github.com/kristof-mattei) ([`c039805`](https://github.com/kristof-mattei/twistlock/commit/c03980579f56a528ff183b9cde27f88ed1952242))
-- *(endpoints)* Remove the duplicate `204` and `304` mapping tests of `StopContainer` by [Kristof Mattei](https://github.com/kristof-mattei) ([`af9c8d8`](https://github.com/kristof-mattei/twistlock/commit/af9c8d80beb6f020fdefd18c2b95bfd32def195b))
-- Decode list and inspect responses, and map undecodable and truncated bodies to `Deserialize` and `TransportError::Body` by [Kristof Mattei](https://github.com/kristof-mattei) ([`a6c04ca`](https://github.com/kristof-mattei/twistlock/commit/a6c04ca0e1f15d140442230be496116df1a90b35))
-- Move the fake daemon tests to `tests/fake_daemon.rs` by [Kristof Mattei](https://github.com/kristof-mattei) ([`a4a2345`](https://github.com/kristof-mattei/twistlock/commit/a4a2345cd9b5325661fae7610e3f01f62b55e8c7))
+- *(client)* `Client::call` maps an `ErrorResponse` to `ApiEndpointCallError::Daemon` by [Kristof Mattei](https://github.com/kristof-mattei) in [#787](https://github.com/kristof-mattei/twistlock/pull/787) ([`c039805`](https://github.com/kristof-mattei/twistlock/commit/c03980579f56a528ff183b9cde27f88ed1952242))
+- *(endpoints)* Remove the duplicate `204` and `304` mapping tests of `StopContainer` by [Kristof Mattei](https://github.com/kristof-mattei) in [#791](https://github.com/kristof-mattei/twistlock/pull/791) ([`af9c8d8`](https://github.com/kristof-mattei/twistlock/commit/af9c8d80beb6f020fdefd18c2b95bfd32def195b))
+- Decode list and inspect responses, and map undecodable and truncated bodies to `Deserialize` and `TransportError::Body` by [Kristof Mattei](https://github.com/kristof-mattei) in [#794](https://github.com/kristof-mattei/twistlock/pull/794) ([`a6c04ca`](https://github.com/kristof-mattei/twistlock/commit/a6c04ca0e1f15d140442230be496116df1a90b35))
+- Move the fake daemon tests to `tests/fake_daemon.rs` by [Kristof Mattei](https://github.com/kristof-mattei) in [#800](https://github.com/kristof-mattei/twistlock/pull/800) ([`a4a2345`](https://github.com/kristof-mattei/twistlock/commit/a4a2345cd9b5325661fae7610e3f01f62b55e8c7))
 ## [0.11.0](https://github.com/kristof-mattei/twistlock/compare/v0.10.0..v0.11.0) - 2026-10-29
 
 ### ⚠️ Breaking Changes
 
-- *(models)* Expose `status` and `health` on `ContainerState` by [Kristof Mattei](https://github.com/kristof-mattei) ([`1e92e93`](https://github.com/kristof-mattei/twistlock/commit/1e92e93344249a62ed1d80bdb6d5e1739efdeef9))
+- *(models)* Expose `status` and `health` on `ContainerState` by [Kristof Mattei](https://github.com/kristof-mattei) in [#781](https://github.com/kristof-mattei/twistlock/pull/781) ([`1e92e93`](https://github.com/kristof-mattei/twistlock/commit/1e92e93344249a62ed1d80bdb6d5e1739efdeef9))
 ## [0.10.0](https://github.com/kristof-mattei/twistlock/compare/v0.9.0..v0.10.0) - 2026-10-29
 
 ### 🚀 Features
 
-- *(config)* Restore `Clone` on `Endpoint` by [Kristof Mattei](https://github.com/kristof-mattei) ([`4ba1178`](https://github.com/kristof-mattei/twistlock/commit/4ba11785a9c16e6654793684f5a49e4f08cd091c))
-- *(config)* Restore `Debug` on `Endpoint` by [Kristof Mattei](https://github.com/kristof-mattei) ([`8b98d34`](https://github.com/kristof-mattei/twistlock/commit/8b98d348c889ff1f09e5e1485b0991ea590b8395))
+- *(config)* Restore `Clone` on `Endpoint` by [Kristof Mattei](https://github.com/kristof-mattei) in [#777](https://github.com/kristof-mattei/twistlock/pull/777) ([`4ba1178`](https://github.com/kristof-mattei/twistlock/commit/4ba11785a9c16e6654793684f5a49e4f08cd091c))
+- *(config)* Restore `Debug` on `Endpoint` by [Kristof Mattei](https://github.com/kristof-mattei) in [#779](https://github.com/kristof-mattei/twistlock/pull/779) ([`8b98d34`](https://github.com/kristof-mattei/twistlock/commit/8b98d348c889ff1f09e5e1485b0991ea590b8395))
 ## [0.9.0](https://github.com/kristof-mattei/twistlock/compare/v0.8.1..v0.9.0) - 2026-10-29
 
 ### ⚠️ Breaking Changes
 
-- *(client)* Remove the request timeout from `Client::build` by [Kristof Mattei](https://github.com/kristof-mattei) ([`149528d`](https://github.com/kristof-mattei/twistlock/commit/149528d410817b5099581dd24694e8a05e4c6a2b))
+- *(client)* Remove the request timeout from `Client::build` by [Kristof Mattei](https://github.com/kristof-mattei) in [#758](https://github.com/kristof-mattei/twistlock/pull/758) ([`149528d`](https://github.com/kristof-mattei/twistlock/commit/149528d410817b5099581dd24694e8a05e4c6a2b))
 
   `Client::build` no longer takes a timeout, and `TransportError::Timeout` no longer exists. To limit a call, wrap it in `tokio::time::timeout`, with a limit above the grace period for a restart:
 
@@ -134,182 +162,182 @@
     let containers =
         tokio::time::timeout(Duration::from_secs(30), client.list_containers(&filters)).await??;
     ```
-- *(client)* Take a `StopTimeout` in `restart_container` by [Kristof Mattei](https://github.com/kristof-mattei) ([`a15c529`](https://github.com/kristof-mattei/twistlock/commit/a15c529d484917c5b012bd1e5d538a4a85cec685))
+- *(client)* Take a `StopTimeout` in `restart_container` by [Kristof Mattei](https://github.com/kristof-mattei) in [#760](https://github.com/kristof-mattei/twistlock/pull/760) ([`a15c529`](https://github.com/kristof-mattei/twistlock/commit/a15c529d484917c5b012bd1e5d538a4a85cec685))
 
   `restart_container` takes a `StopTimeout` instead of a `Duration`. To keep sending a timeout, pass `StopTimeout::After(timeout)`; a partial second now rounds up instead of down.
-- Make `Client::call`, `ApiEndpoint` and `endpoints` crate-private by [Kristof Mattei](https://github.com/kristof-mattei) ([`789372c`](https://github.com/kristof-mattei/twistlock/commit/789372ce1481280ec635bcb5f65d3721ffd4d506))
-- Make `ApiEndpointCallError` non-generic with a `Daemon` variant from `ErrorResponse` by [Kristof Mattei](https://github.com/kristof-mattei) ([`93aedcd`](https://github.com/kristof-mattei/twistlock/commit/93aedcd4b3b19782b7ab0af2a53ee587007a8ef6))
+- Make `Client::call`, `ApiEndpoint` and `endpoints` crate-private by [Kristof Mattei](https://github.com/kristof-mattei) in [#761](https://github.com/kristof-mattei/twistlock/pull/761) ([`789372c`](https://github.com/kristof-mattei/twistlock/commit/789372ce1481280ec635bcb5f65d3721ffd4d506))
+- Make `ApiEndpointCallError` non-generic with a `Daemon` variant from `ErrorResponse` by [Kristof Mattei](https://github.com/kristof-mattei) in [#765](https://github.com/kristof-mattei/twistlock/pull/765) ([`93aedcd`](https://github.com/kristof-mattei/twistlock/commit/93aedcd4b3b19782b7ab0af2a53ee587007a8ef6))
 
   A daemon error is `ApiEndpointCallError::Daemon { status, message }` instead of `Typed`. Any other error body is `HttpError` instead of `Generic`.
-- *(client)* Switch the HTTP client to `reqwest` by [Kristof Mattei](https://github.com/kristof-mattei) ([`8018fc3`](https://github.com/kristof-mattei/twistlock/commit/8018fc341eb09047e626e2a0f0f10f82f426f545))
+- *(client)* Switch the HTTP client to `reqwest` by [Kristof Mattei](https://github.com/kristof-mattei) in [#768](https://github.com/kristof-mattei/twistlock/pull/768) ([`8018fc3`](https://github.com/kristof-mattei/twistlock/commit/8018fc341eb09047e626e2a0f0f10f82f426f545))
 
   `TransportError::Send`, `TransportError::Body` and `EventStreamError::Frame` wrap a `reqwest::Error`, and `TransportError::Build` is gone. `BuildError` is now `InvalidEndpoint`, `Read`, `EmptyCa`, `InvalidCa`, `InvalidIdentity` and `Client`. `Client::build` rejects a `Direct` endpoint with a scheme other than `http` or `https`. `cacert` and `client_credentials` are read only for an `https` endpoint, which verifies the daemon certificate against the host in its URI instead of `docker.localhost`. When `cacert` is `None`, macOS and Windows verify the daemon certificate with the operating system's verifier, which replaces webpki there. Other platforms still verify it with webpki against the operating system's root certificates.
-- *(config)* Resolve the host like the Docker CLI by [Kristof Mattei](https://github.com/kristof-mattei) ([`8a7c71a`](https://github.com/kristof-mattei/twistlock/commit/8a7c71a5700aecf7d21b32f8590c9883323fbf23))
+- *(config)* Resolve the host like the Docker CLI by [Kristof Mattei](https://github.com/kristof-mattei) in [#772](https://github.com/kristof-mattei/twistlock/pull/772) ([`8a7c71a`](https://github.com/kristof-mattei/twistlock/commit/8a7c71a5700aecf7d21b32f8590c9883323fbf23))
 
   Build an `Endpoint` with `parse`, which takes a `DOCKER_HOST` value and returns a `ParseError` instead of a `String`. A host without a scheme is assumed to be TCP. Pass the CA certificate and the client credentials to `Endpoint::with_tls` as a `Tls` instead of to `Client::build`. `ClientCredentialPaths` moved from `client` to `config`, and `BuildError::InvalidEndpoint` is gone. `Endpoint` no longer implements `Clone` or `Debug`, and `ClientCredentialPaths` no longer implements `Debug`.
 
 ### 🚀 Features
 
-- *(client)* Add `stop_container` by [Kristof Mattei](https://github.com/kristof-mattei) ([`246a673`](https://github.com/kristof-mattei/twistlock/commit/246a673ed6762204eebf50c615f2da63f22b1e5f))
+- *(client)* Add `stop_container` by [Kristof Mattei](https://github.com/kristof-mattei) in [#764](https://github.com/kristof-mattei/twistlock/pull/764) ([`246a673`](https://github.com/kristof-mattei/twistlock/commit/246a673ed6762204eebf50c615f2da63f22b1e5f))
 
 ### 🐛 Bug Fixes
 
-- *(config)* Connect an empty host with TLS to `tcp://localhost:2376` by [Kristof Mattei](https://github.com/kristof-mattei) ([`8a982c1`](https://github.com/kristof-mattei/twistlock/commit/8a982c18628fc0437f137fdb95f10ca9d71431d9))
+- *(config)* Connect an empty host with TLS to `tcp://localhost:2376` by [Kristof Mattei](https://github.com/kristof-mattei) in [#776](https://github.com/kristof-mattei/twistlock/pull/776) ([`8a982c1`](https://github.com/kristof-mattei/twistlock/commit/8a982c18628fc0437f137fdb95f10ca9d71431d9))
 ## [0.8.1](https://github.com/kristof-mattei/twistlock/compare/v0.8.0..v0.8.1) - 2026-10-07
 
 ### 🐛 Bug Fixes
 
-- *(deps)* Update rust crate hyper-unix-socket to 0.7.0 by [renovate\[bot\]](https://github.com/renovate[bot]) ([`e2d4fba`](https://github.com/kristof-mattei/twistlock/commit/e2d4fba44758b207ad45cc92a85ea9000c14871a))
-- *(deps)* Raise `tokio` to 1.53.0 for `hyper-unix-socket` 0.7.0 by [Kristof Mattei](https://github.com/kristof-mattei) ([`21a103a`](https://github.com/kristof-mattei/twistlock/commit/21a103a46a45fcfc564fc0aa80befee52c5b3499))
+- *(deps)* Update rust crate hyper-unix-socket to 0.7.0 by [renovate\[bot\]](https://github.com/renovate[bot]) in [#664](https://github.com/kristof-mattei/twistlock/pull/664) ([`e2d4fba`](https://github.com/kristof-mattei/twistlock/commit/e2d4fba44758b207ad45cc92a85ea9000c14871a))
+- *(deps)* Raise `tokio` to 1.53.0 for `hyper-unix-socket` 0.7.0 by [Kristof Mattei](https://github.com/kristof-mattei) in [#664](https://github.com/kristof-mattei/twistlock/pull/664) ([`21a103a`](https://github.com/kristof-mattei/twistlock/commit/21a103a46a45fcfc564fc0aa80befee52c5b3499))
 ## [0.8.0](https://github.com/kristof-mattei/twistlock/compare/v0.7.0..v0.8.0) - 2026-09-21
 
 ### ⚠️ Breaking Changes
 
-- *(client)* Replace `produce_events` with a pull-based `EventSubscription` by [Kristof Mattei](https://github.com/kristof-mattei) ([`613ba6e`](https://github.com/kristof-mattei/twistlock/commit/613ba6ea42174abe1a6be8906c370d0a251a4016))
-- Return typed errors instead of `eyre::Report` by [Kristof Mattei](https://github.com/kristof-mattei) ([`f571219`](https://github.com/kristof-mattei/twistlock/commit/f57121917ae2150b8441c8115ccb0d6cebb1265e))
+- *(client)* Replace `produce_events` with a pull-based `EventSubscription` by [Kristof Mattei](https://github.com/kristof-mattei) in [#606](https://github.com/kristof-mattei/twistlock/pull/606) ([`613ba6e`](https://github.com/kristof-mattei/twistlock/commit/613ba6ea42174abe1a6be8906c370d0a251a4016))
+- Return typed errors instead of `eyre::Report` by [Kristof Mattei](https://github.com/kristof-mattei) in [#610](https://github.com/kristof-mattei/twistlock/pull/610) ([`f571219`](https://github.com/kristof-mattei/twistlock/commit/f57121917ae2150b8441c8115ccb0d6cebb1265e))
 
 ### 🐛 Bug Fixes
 
-- *(client)* Return an unsuccessful response as an error from `send_request` by [Kristof Mattei](https://github.com/kristof-mattei) ([`e45fd1c`](https://github.com/kristof-mattei/twistlock/commit/e45fd1ca095ca2911b7e36c7b595c7da23a88111))
-- *(client)* Read a response body under the client timeout by [Kristof Mattei](https://github.com/kristof-mattei) ([`f89af5c`](https://github.com/kristof-mattei/twistlock/commit/f89af5ce5a62f265685b77d957e8ae5f28784d8e))
+- *(client)* Return an unsuccessful response as an error from `send_request` by [Kristof Mattei](https://github.com/kristof-mattei) in [#605](https://github.com/kristof-mattei/twistlock/pull/605) ([`e45fd1c`](https://github.com/kristof-mattei/twistlock/commit/e45fd1ca095ca2911b7e36c7b595c7da23a88111))
+- *(client)* Read a response body under the client timeout by [Kristof Mattei](https://github.com/kristof-mattei) in [#611](https://github.com/kristof-mattei/twistlock/pull/611) ([`f89af5c`](https://github.com/kristof-mattei/twistlock/commit/f89af5ce5a62f265685b77d957e8ae5f28784d8e))
 
 ### ⚙️ Miscellaneous Tasks
 
-- *(package)* Stop publishing the Docker API captures by [Kristof Mattei](https://github.com/kristof-mattei) ([`a5c8c53`](https://github.com/kristof-mattei/twistlock/commit/a5c8c536f76abde0821b78c1bce3e0367d5f81f1))
-- Build and test against the declared minimal versions by [Kristof Mattei](https://github.com/kristof-mattei) ([`29429b8`](https://github.com/kristof-mattei/twistlock/commit/29429b8b3039657eb88c076900ee260d0ec6c148))
-- Check the public API of a pull request with `cargo semver-checks` by [Kristof Mattei](https://github.com/kristof-mattei) ([`51480b7`](https://github.com/kristof-mattei/twistlock/commit/51480b7ca5b4631890a19d17164b9c62d16ac012))
+- *(package)* Stop publishing the Docker API captures by [Kristof Mattei](https://github.com/kristof-mattei) in [#590](https://github.com/kristof-mattei/twistlock/pull/590) ([`a5c8c53`](https://github.com/kristof-mattei/twistlock/commit/a5c8c536f76abde0821b78c1bce3e0367d5f81f1))
+- Build and test against the declared minimal versions by [Kristof Mattei](https://github.com/kristof-mattei) in [#608](https://github.com/kristof-mattei/twistlock/pull/608) ([`29429b8`](https://github.com/kristof-mattei/twistlock/commit/29429b8b3039657eb88c076900ee260d0ec6c148))
+- Check the public API of a pull request with `cargo semver-checks` by [Kristof Mattei](https://github.com/kristof-mattei) in [#609](https://github.com/kristof-mattei/twistlock/pull/609) ([`51480b7`](https://github.com/kristof-mattei/twistlock/commit/51480b7ca5b4631890a19d17164b9c62d16ac012))
 ## [0.7.0](https://github.com/kristof-mattei/twistlock/compare/v0.6.0..v0.7.0) - 2026-09-19
 
 ### ⚠️ Breaking Changes
 
-- *(filters)* Add the `isolation` filter by [Kristof Mattei](https://github.com/kristof-mattei) ([`a6d15db`](https://github.com/kristof-mattei/twistlock/commit/a6d15dbcfd0dcb0af786ce5049d1fa6024924a47))
+- *(filters)* Add the `isolation` filter by [Kristof Mattei](https://github.com/kristof-mattei) in [#586](https://github.com/kristof-mattei/twistlock/pull/586) ([`a6d15db`](https://github.com/kristof-mattei/twistlock/commit/a6d15dbcfd0dcb0af786ce5049d1fa6024924a47))
 
 ### 🐛 Bug Fixes
 
-- *(endpoints)* Send `all=true` for an `exited` filter by [Kristof Mattei](https://github.com/kristof-mattei) ([`12f1827`](https://github.com/kristof-mattei/twistlock/commit/12f1827d1f82ff310888497de4f4e513042f1e50))
+- *(endpoints)* Send `all=true` for an `exited` filter by [Kristof Mattei](https://github.com/kristof-mattei) in [#585](https://github.com/kristof-mattei/twistlock/pull/585) ([`12f1827`](https://github.com/kristof-mattei/twistlock/commit/12f1827d1f82ff310888497de4f4e513042f1e50))
 
 ### 🚜 Refactor
 
-- *(filters)* Rename the `Display` binding `s` to `value` by [Kristof Mattei](https://github.com/kristof-mattei) ([`eb76d47`](https://github.com/kristof-mattei/twistlock/commit/eb76d47d4c51d8e2581ed69d5f3961ef20b6780d))
+- *(filters)* Rename the `Display` binding `s` to `value` by [Kristof Mattei](https://github.com/kristof-mattei) in [#588](https://github.com/kristof-mattei/twistlock/pull/588) ([`eb76d47`](https://github.com/kristof-mattei/twistlock/commit/eb76d47d4c51d8e2581ed69d5f3961ef20b6780d))
 
 ### 🧪 Testing
 
-- *(client)* Cover an event stream ended by the daemon by [Kristof Mattei](https://github.com/kristof-mattei) ([`43c5476`](https://github.com/kristof-mattei/twistlock/commit/43c5476c7ad4369bcd2a64fd230195c66dc7c062))
+- *(client)* Cover an event stream ended by the daemon by [Kristof Mattei](https://github.com/kristof-mattei) in [#583](https://github.com/kristof-mattei/twistlock/pull/583) ([`43c5476`](https://github.com/kristof-mattei/twistlock/commit/43c5476c7ad4369bcd2a64fd230195c66dc7c062))
 
 ### ⚙️ Miscellaneous Tasks
 
-- *(codeql)* Install mold before the Rust analysis by [Kristof Mattei](https://github.com/kristof-mattei) ([`57ea65e`](https://github.com/kristof-mattei/twistlock/commit/57ea65e196db2aa5643351b8f5de254ad035cba6))
+- *(codeql)* Install mold before the Rust analysis by [Kristof Mattei](https://github.com/kristof-mattei) in [#579](https://github.com/kristof-mattei/twistlock/pull/579) ([`57ea65e`](https://github.com/kristof-mattei/twistlock/commit/57ea65e196db2aa5643351b8f5de254ad035cba6))
 ## [0.6.0](https://github.com/kristof-mattei/twistlock/compare/v0.5.0..v0.6.0) - 2026-09-18
 
 ### ⚠️ Breaking Changes
 
-- *(models)* Type `ContainerSummary::state` as `Status` by [Kristof Mattei](https://github.com/kristof-mattei) ([`40a09d8`](https://github.com/kristof-mattei/twistlock/commit/40a09d83c8e7674128b0f884bc10fa8ec93a0998))
-- *(models)* Remove `EventBody::scope` and `EventScope` by [Kristof Mattei](https://github.com/kristof-mattei) ([`b3866e8`](https://github.com/kristof-mattei/twistlock/commit/b3866e8ab0d727ef44190f69e204c5dbb4be4979))
+- *(models)* Type `ContainerSummary::state` as `Status` by [Kristof Mattei](https://github.com/kristof-mattei) in [#571](https://github.com/kristof-mattei/twistlock/pull/571) ([`40a09d8`](https://github.com/kristof-mattei/twistlock/commit/40a09d83c8e7674128b0f884bc10fa8ec93a0998))
+- *(models)* Remove `EventBody::scope` and `EventScope` by [Kristof Mattei](https://github.com/kristof-mattei) in [#572](https://github.com/kristof-mattei/twistlock/pull/572) ([`b3866e8`](https://github.com/kristof-mattei/twistlock/commit/b3866e8ab0d727ef44190f69e204c5dbb4be4979))
 
 ### 🐛 Bug Fixes
 
-- *(client)* Return a failed frame read from `produce_events` by [Kristof Mattei](https://github.com/kristof-mattei) ([`1598313`](https://github.com/kristof-mattei/twistlock/commit/15983133d73cea777a0df07ee140164328c57544))
+- *(client)* Return a failed frame read from `produce_events` by [Kristof Mattei](https://github.com/kristof-mattei) in [#573](https://github.com/kristof-mattei/twistlock/pull/573) ([`1598313`](https://github.com/kristof-mattei/twistlock/commit/15983133d73cea777a0df07ee140164328c57544))
 ## [0.5.0](https://github.com/kristof-mattei/twistlock/compare/v0.4.0..v0.5.0) - 2026-09-17
 
 ### ⚠️ Breaking Changes
 
-- *(models)* Make `Event` an enum over its type by [Kristof Mattei](https://github.com/kristof-mattei) ([`f8496fc`](https://github.com/kristof-mattei/twistlock/commit/f8496fc5671461bea96978024b311cb9df6f177e))
-- *(models)* Split `Event::Other` into the documented kinds by [Kristof Mattei](https://github.com/kristof-mattei) ([`b938862`](https://github.com/kristof-mattei/twistlock/commit/b938862f7fbee85f930aef1b0eb91b67afa03b2f))
-- *(models)* Type the container and network IDs by [Kristof Mattei](https://github.com/kristof-mattei) ([`84f98f0`](https://github.com/kristof-mattei/twistlock/commit/84f98f0f4c8d2edc1a932f23a60768fdbc8b795f))
-- *(client)* Take `ContainerRef` and `NetworkRef` in the ID-taking methods by [Kristof Mattei](https://github.com/kristof-mattei) ([`508f72c`](https://github.com/kristof-mattei/twistlock/commit/508f72cbad2d4e57e829e37f2e26e87fe07efb87))
-- *(client)* Send an undecodable event as `EventDecodeError` by [Kristof Mattei](https://github.com/kristof-mattei) ([`841ab93`](https://github.com/kristof-mattei/twistlock/commit/841ab934bbca5b0bca177b5629b7cc14bd42dbf2))
-- *(endpoint)* Let `ApiEndpoint::Request` borrow by [Kristof Mattei](https://github.com/kristof-mattei) ([`b55e05e`](https://github.com/kristof-mattei/twistlock/commit/b55e05ea33ad62959cc275abcaa70694f78a971c))
+- *(models)* Make `Event` an enum over its type by [Kristof Mattei](https://github.com/kristof-mattei) in [#550](https://github.com/kristof-mattei/twistlock/pull/550) ([`f8496fc`](https://github.com/kristof-mattei/twistlock/commit/f8496fc5671461bea96978024b311cb9df6f177e))
+- *(models)* Split `Event::Other` into the documented kinds by [Kristof Mattei](https://github.com/kristof-mattei) in [#556](https://github.com/kristof-mattei/twistlock/pull/556) ([`b938862`](https://github.com/kristof-mattei/twistlock/commit/b938862f7fbee85f930aef1b0eb91b67afa03b2f))
+- *(models)* Type the container and network IDs by [Kristof Mattei](https://github.com/kristof-mattei) in [#556](https://github.com/kristof-mattei/twistlock/pull/556) ([`84f98f0`](https://github.com/kristof-mattei/twistlock/commit/84f98f0f4c8d2edc1a932f23a60768fdbc8b795f))
+- *(client)* Take `ContainerRef` and `NetworkRef` in the ID-taking methods by [Kristof Mattei](https://github.com/kristof-mattei) in [#556](https://github.com/kristof-mattei/twistlock/pull/556) ([`508f72c`](https://github.com/kristof-mattei/twistlock/commit/508f72cbad2d4e57e829e37f2e26e87fe07efb87))
+- *(client)* Send an undecodable event as `EventDecodeError` by [Kristof Mattei](https://github.com/kristof-mattei) in [#566](https://github.com/kristof-mattei/twistlock/pull/566) ([`841ab93`](https://github.com/kristof-mattei/twistlock/commit/841ab934bbca5b0bca177b5629b7cc14bd42dbf2))
+- *(endpoint)* Let `ApiEndpoint::Request` borrow by [Kristof Mattei](https://github.com/kristof-mattei) in [#567](https://github.com/kristof-mattei/twistlock/pull/567) ([`b55e05e`](https://github.com/kristof-mattei/twistlock/commit/b55e05ea33ad62959cc275abcaa70694f78a971c))
 
 ### 🚀 Features
 
-- *(models)* Implement `FromStr` for `NetworkId` by [Kristof Mattei](https://github.com/kristof-mattei) ([`8438440`](https://github.com/kristof-mattei/twistlock/commit/843844060af97858d41115a5b585afa8c72ef190))
-- *(models)* Expose `NetworkID` on container networks by [Kristof Mattei](https://github.com/kristof-mattei) ([`8f36cf6`](https://github.com/kristof-mattei/twistlock/commit/8f36cf6fb91c839e4ba7a37274e0e231050e8089))
+- *(models)* Implement `FromStr` for `NetworkId` by [Kristof Mattei](https://github.com/kristof-mattei) in [#565](https://github.com/kristof-mattei/twistlock/pull/565) ([`8438440`](https://github.com/kristof-mattei/twistlock/commit/843844060af97858d41115a5b585afa8c72ef190))
+- *(models)* Expose `NetworkID` on container networks by [Kristof Mattei](https://github.com/kristof-mattei) in [#565](https://github.com/kristof-mattei/twistlock/pull/565) ([`8f36cf6`](https://github.com/kristof-mattei/twistlock/commit/8f36cf6fb91c839e4ba7a37274e0e231050e8089))
 
 ### 🐛 Bug Fixes
 
-- *(client)* Use the error type of `InspectNetwork` in `inspect_network` by [Kristof Mattei](https://github.com/kristof-mattei) ([`880da2d`](https://github.com/kristof-mattei/twistlock/commit/880da2d5dd855be6f5e13f3767de7d79a249c39c))
-- *(filters)* Derive `Eq` and `Hash` on `Status` by [Kristof Mattei](https://github.com/kristof-mattei) ([`062ca3d`](https://github.com/kristof-mattei/twistlock/commit/062ca3dd30d8afe0932cc96f97a4525fc59a10a3))
+- *(client)* Use the error type of `InspectNetwork` in `inspect_network` by [Kristof Mattei](https://github.com/kristof-mattei) in [#569](https://github.com/kristof-mattei/twistlock/pull/569) ([`880da2d`](https://github.com/kristof-mattei/twistlock/commit/880da2d5dd855be6f5e13f3767de7d79a249c39c))
+- *(filters)* Derive `Eq` and `Hash` on `Status` by [Kristof Mattei](https://github.com/kristof-mattei) in [#570](https://github.com/kristof-mattei/twistlock/pull/570) ([`062ca3d`](https://github.com/kristof-mattei/twistlock/commit/062ca3dd30d8afe0932cc96f97a4525fc59a10a3))
 ## [0.4.0](https://github.com/kristof-mattei/twistlock/compare/v0.3.1..v0.4.0) - 2026-09-15
 
 ### ⚠️ Breaking Changes
 
-- *(models)* Rename `Container` to `ContainerSummary` by [Kristof Mattei](https://github.com/kristof-mattei) ([`647e8d5`](https://github.com/kristof-mattei/twistlock/commit/647e8d563278222d5098aec8ffaebb0b572f4dc5))
+- *(models)* Rename `Container` to `ContainerSummary` by [Kristof Mattei](https://github.com/kristof-mattei) in [#544](https://github.com/kristof-mattei/twistlock/pull/544) ([`647e8d5`](https://github.com/kristof-mattei/twistlock/commit/647e8d563278222d5098aec8ffaebb0b572f4dc5))
 
 ### 🚀 Features
 
-- *(models)* Expose `DNSNames` on container networks by [Kristof Mattei](https://github.com/kristof-mattei) ([`59537fe`](https://github.com/kristof-mattei/twistlock/commit/59537fee1238e1c03dac950e7debf8cf0b42536b))
+- *(models)* Expose `DNSNames` on container networks by [Kristof Mattei](https://github.com/kristof-mattei) in [#543](https://github.com/kristof-mattei/twistlock/pull/543) ([`59537fe`](https://github.com/kristof-mattei/twistlock/commit/59537fee1238e1c03dac950e7debf8cf0b42536b))
 
 ### 🧪 Testing
 
-- *(models)* Drop the subnet null and absent tests, they test serde by [Kristof Mattei](https://github.com/kristof-mattei) ([`bb775b7`](https://github.com/kristof-mattei/twistlock/commit/bb775b7e6a994b2ce7193eed4fc3e24421dbe8e2))
+- *(models)* Drop the subnet null and absent tests, they test serde by [Kristof Mattei](https://github.com/kristof-mattei) in [#549](https://github.com/kristof-mattei/twistlock/pull/549) ([`bb775b7`](https://github.com/kristof-mattei/twistlock/commit/bb775b7e6a994b2ce7193eed4fc3e24421dbe8e2))
 ## [0.3.1](https://github.com/kristof-mattei/twistlock/compare/v0.3.0..v0.3.1) - 2026-09-14
 
 ### 📚 Documentation
 
-- *(filters)* The default container list includes paused and restarting by [Kristof Mattei](https://github.com/kristof-mattei) ([`bcc4b11`](https://github.com/kristof-mattei/twistlock/commit/bcc4b112ee2ddf44753fab65b32d984110cdf4cf))
+- *(filters)* The default container list includes paused and restarting by [Kristof Mattei](https://github.com/kristof-mattei) in [#538](https://github.com/kristof-mattei/twistlock/pull/538) ([`bcc4b11`](https://github.com/kristof-mattei/twistlock/commit/bcc4b112ee2ddf44753fab65b32d984110cdf4cf))
 ## [0.3.0](https://github.com/kristof-mattei/twistlock/compare/v0.2.1..v0.3.0) - 2026-09-03
 
 ### ⚠️ Breaking Changes
 
-- Couple the client key and cert into `ClientCredentialPaths` by [Kristof Mattei](https://github.com/kristof-mattei) ([`d90bc80`](https://github.com/kristof-mattei/twistlock/commit/d90bc80f8a500af122bc04bef59ef56402cd1a69))
+- Couple the client key and cert into `ClientCredentialPaths` by [Kristof Mattei](https://github.com/kristof-mattei) in [#492](https://github.com/kristof-mattei/twistlock/pull/492) ([`d90bc80`](https://github.com/kristof-mattei/twistlock/commit/d90bc80f8a500af122bc04bef59ef56402cd1a69))
 
   `Client::build` takes `Option<ClientCredentialPaths>` instead of separate `client_key` and `client_cert` options. Callers provide both paths in the struct, or neither.
 
 ### 🐛 Bug Fixes
 
-- Build all features for docs by [Kristof Mattei](https://github.com/kristof-mattei) ([`1b0ba83`](https://github.com/kristof-mattei/twistlock/commit/1b0ba83f88bceb28563c1e88ea5e1e55a1760c2a))
-- Load all certificates from `cacert` and client cert PEM files by [Kristof Mattei](https://github.com/kristof-mattei) ([`3e2937d`](https://github.com/kristof-mattei/twistlock/commit/3e2937dc5809f34d369d02bc6308082a117a8322))
-- Tolerate unparsable certificates in the OS trust store by [Kristof Mattei](https://github.com/kristof-mattei) ([`137fe41`](https://github.com/kristof-mattei/twistlock/commit/137fe4109eaef1834cd5a02efb76241d3ada0cbd))
+- Build all features for docs by [Kristof Mattei](https://github.com/kristof-mattei) in [#389](https://github.com/kristof-mattei/twistlock/pull/389) ([`1b0ba83`](https://github.com/kristof-mattei/twistlock/commit/1b0ba83f88bceb28563c1e88ea5e1e55a1760c2a))
+- Load all certificates from `cacert` and client cert PEM files by [Kristof Mattei](https://github.com/kristof-mattei) in [#489](https://github.com/kristof-mattei/twistlock/pull/489) ([`3e2937d`](https://github.com/kristof-mattei/twistlock/commit/3e2937dc5809f34d369d02bc6308082a117a8322))
+- Tolerate unparsable certificates in the OS trust store by [Kristof Mattei](https://github.com/kristof-mattei) in [#491](https://github.com/kristof-mattei/twistlock/pull/491) ([`137fe41`](https://github.com/kristof-mattei/twistlock/commit/137fe4109eaef1834cd5a02efb76241d3ada0cbd))
 
 ### ⚙️ Miscellaneous Tasks
 
-- Tasks.json should not be executable by [Kristof Mattei](https://github.com/kristof-mattei) ([`5527290`](https://github.com/kristof-mattei/twistlock/commit/552729080cf37c4ef92e90228e73971c42540bd9))
-- Remove unused word by [Kristof Mattei](https://github.com/kristof-mattei) ([`4cf5b2d`](https://github.com/kristof-mattei/twistlock/commit/4cf5b2dbd13e7d5f8143634ffaa773f10175141c))
-- Update dictionary by [Kristof Mattei](https://github.com/kristof-mattei) ([`e7f3adf`](https://github.com/kristof-mattei/twistlock/commit/e7f3adf73bd90fcf5c8312052e247aafa3bb5dea))
-- Update dictionary by [Kristof Mattei](https://github.com/kristof-mattei) ([`7d8dfb3`](https://github.com/kristof-mattei/twistlock/commit/7d8dfb3132bff15ec3d5f0a8f79279fcceb0a5a7))
+- Tasks.json should not be executable by [Kristof Mattei](https://github.com/kristof-mattei) in [#279](https://github.com/kristof-mattei/twistlock/pull/279) ([`5527290`](https://github.com/kristof-mattei/twistlock/commit/552729080cf37c4ef92e90228e73971c42540bd9))
+- Remove unused word by [Kristof Mattei](https://github.com/kristof-mattei) in [#409](https://github.com/kristof-mattei/twistlock/pull/409) ([`4cf5b2d`](https://github.com/kristof-mattei/twistlock/commit/4cf5b2dbd13e7d5f8143634ffaa773f10175141c))
+- Update dictionary by [Kristof Mattei](https://github.com/kristof-mattei) in [#409](https://github.com/kristof-mattei/twistlock/pull/409) ([`e7f3adf`](https://github.com/kristof-mattei/twistlock/commit/e7f3adf73bd90fcf5c8312052e247aafa3bb5dea))
+- Update dictionary by [Kristof Mattei](https://github.com/kristof-mattei) in [#433](https://github.com/kristof-mattei/twistlock/pull/433) ([`7d8dfb3`](https://github.com/kristof-mattei/twistlock/commit/7d8dfb3132bff15ec3d5f0a8f79279fcceb0a5a7))
 ## [0.2.1](https://github.com/kristof-mattei/twistlock/compare/v0.2.0..v0.2.1) - 2026-04-23
 
 ### 🐛 Bug Fixes
 
-- *(deps)* `mimalloc` by default now is v3, removing flag by [Kristof Mattei](https://github.com/kristof-mattei) ([`c0fdb8a`](https://github.com/kristof-mattei/twistlock/commit/c0fdb8aa5fae0dd08bcfb2441388bd458dd23a0c))
-- *(deps)* Update rust crate mimalloc to 0.1.50 by [renovate\[bot\]](https://github.com/renovate[bot]) ([`f488e9c`](https://github.com/kristof-mattei/twistlock/commit/f488e9c023782304221631029603e77be7779648))
-- Added tests for filters by [Kristof Mattei](https://github.com/kristof-mattei) ([`36ec63f`](https://github.com/kristof-mattei/twistlock/commit/36ec63fbb2df5947d2822dc0b6359cc8cb05ffe8))
+- *(deps)* `mimalloc` by default now is v3, removing flag by [Kristof Mattei](https://github.com/kristof-mattei) in [#109](https://github.com/kristof-mattei/twistlock/pull/109) ([`c0fdb8a`](https://github.com/kristof-mattei/twistlock/commit/c0fdb8aa5fae0dd08bcfb2441388bd458dd23a0c))
+- *(deps)* Update rust crate mimalloc to 0.1.50 by [renovate\[bot\]](https://github.com/renovate[bot]) in [#120](https://github.com/kristof-mattei/twistlock/pull/120) ([`f488e9c`](https://github.com/kristof-mattei/twistlock/commit/f488e9c023782304221631029603e77be7779648))
+- Added tests for filters by [Kristof Mattei](https://github.com/kristof-mattei) in [#101](https://github.com/kristof-mattei/twistlock/pull/101) ([`36ec63f`](https://github.com/kristof-mattei/twistlock/commit/36ec63fbb2df5947d2822dc0b6359cc8cb05ffe8))
 
 ### ⚙️ Miscellaneous Tasks
 
-- *(release)* Link in release proposal now points to sha as tag doesn't exist yet by [Kristof Mattei](https://github.com/kristof-mattei) ([`f2bcfc8`](https://github.com/kristof-mattei/twistlock/commit/f2bcfc8ed61488c9863b26533432becd6e7267df))
-- Move to keep track by [Kristof Mattei](https://github.com/kristof-mattei) ([`71c557e`](https://github.com/kristof-mattei/twistlock/commit/71c557e9818e3f3fb4244e1275ac65a94cb60053))
-- Restore by [Kristof Mattei](https://github.com/kristof-mattei) ([`6365114`](https://github.com/kristof-mattei/twistlock/commit/6365114bc6be25a2fff8f66a7859c3d217c2d575))
+- *(release)* Link in release proposal now points to sha as tag doesn't exist yet by [Kristof Mattei](https://github.com/kristof-mattei) in [#103](https://github.com/kristof-mattei/twistlock/pull/103) ([`f2bcfc8`](https://github.com/kristof-mattei/twistlock/commit/f2bcfc8ed61488c9863b26533432becd6e7267df))
+- Move to keep track by [Kristof Mattei](https://github.com/kristof-mattei) in [#120](https://github.com/kristof-mattei/twistlock/pull/120) ([`71c557e`](https://github.com/kristof-mattei/twistlock/commit/71c557e9818e3f3fb4244e1275ac65a94cb60053))
+- Restore by [Kristof Mattei](https://github.com/kristof-mattei) in [#120](https://github.com/kristof-mattei/twistlock/pull/120) ([`6365114`](https://github.com/kristof-mattei/twistlock/commit/6365114bc6be25a2fff8f66a7859c3d217c2d575))
 ## [0.2.0](https://github.com/kristof-mattei/twistlock/compare/v0.1.2..v0.2.0) - 2026-04-17
 
 ### ⚠️ Breaking Changes
 
-- Get_name now only returns the first name by [Kristof Mattei](https://github.com/kristof-mattei) ([`ea4d6f2`](https://github.com/kristof-mattei/twistlock/commit/ea4d6f2ebf9ac429888a3c9d0325667473d8059c))
+- Get_name now only returns the first name by [Kristof Mattei](https://github.com/kristof-mattei) in [#98](https://github.com/kristof-mattei/twistlock/pull/98) ([`ea4d6f2`](https://github.com/kristof-mattei/twistlock/commit/ea4d6f2ebf9ac429888a3c9d0325667473d8059c))
 
 ### ⚙️ Miscellaneous Tasks
 
-- Remove unused file by [Kristof Mattei](https://github.com/kristof-mattei) ([`7aa21c5`](https://github.com/kristof-mattei/twistlock/commit/7aa21c5c7581271a985cd2666af03e397ea7dac1))
-- Http client is internal detail by [Kristof Mattei](https://github.com/kristof-mattei) ([`5b8e09a`](https://github.com/kristof-mattei/twistlock/commit/5b8e09acde151b0da517997914b257e3a27a159c))
+- Remove unused file by [Kristof Mattei](https://github.com/kristof-mattei) in [#95](https://github.com/kristof-mattei/twistlock/pull/95) ([`7aa21c5`](https://github.com/kristof-mattei/twistlock/commit/7aa21c5c7581271a985cd2666af03e397ea7dac1))
+- Http client is internal detail by [Kristof Mattei](https://github.com/kristof-mattei) in [#97](https://github.com/kristof-mattei/twistlock/pull/97) ([`5b8e09a`](https://github.com/kristof-mattei/twistlock/commit/5b8e09acde151b0da517997914b257e3a27a159c))
 ## [0.1.2](https://github.com/kristof-mattei/twistlock/compare/v0.1.1..v0.1.2) - 2026-04-17
 
 ### 🐛 Bug Fixes
 
-- Timeouts are a client-specific value, removing and using general labels by [Kristof Mattei](https://github.com/kristof-mattei) ([`2cc5b9e`](https://github.com/kristof-mattei/twistlock/commit/2cc5b9e0b1911f3bde271c02c125764287578a93))
+- Timeouts are a client-specific value, removing and using general labels by [Kristof Mattei](https://github.com/kristof-mattei) in [#92](https://github.com/kristof-mattei/twistlock/pull/92) ([`2cc5b9e`](https://github.com/kristof-mattei/twistlock/commit/2cc5b9e0b1911f3bde271c02c125764287578a93))
 ## [0.1.1](https://github.com/kristof-mattei/twistlock/compare/v0.1.0..v0.1.1) - 2026-04-17
 
 ### ⚙️ Miscellaneous Tasks
 
-- General renames for clarity by [Kristof Mattei](https://github.com/kristof-mattei) ([`6da6f1a`](https://github.com/kristof-mattei/twistlock/commit/6da6f1a1d196c438da5a814ccb3b99a843035778))
+- General renames for clarity by [Kristof Mattei](https://github.com/kristof-mattei) in [#90](https://github.com/kristof-mattei/twistlock/pull/90) ([`6da6f1a`](https://github.com/kristof-mattei/twistlock/commit/6da6f1a1d196c438da5a814ccb3b99a843035778))
 ## [0.1.0](https://github.com/kristof-mattei/twistlock/compare/v0.0.2..v0.1.0) - 2026-04-17
 
 ### 🚀 Features
 
-- Readme by [Kristof Mattei](https://github.com/kristof-mattei) ([`409089c`](https://github.com/kristof-mattei/twistlock/commit/409089c55578aab158544d188f24adb15a102519))
+- Readme by [Kristof Mattei](https://github.com/kristof-mattei) in [#88](https://github.com/kristof-mattei/twistlock/pull/88) ([`409089c`](https://github.com/kristof-mattei/twistlock/commit/409089c55578aab158544d188f24adb15a102519))
 ## [0.0.2](https://github.com/kristof-mattei/twistlock/compare/v0.0.1..v0.0.2) - 2026-04-17
 
 ### ⚙️ Miscellaneous Tasks
 
-- Include tests and examples by [Kristof Mattei](https://github.com/kristof-mattei) ([`afe580b`](https://github.com/kristof-mattei/twistlock/commit/afe580ba19e4bd171181f50334b07128f2a796a3))
+- Include tests and examples by [Kristof Mattei](https://github.com/kristof-mattei) in [#86](https://github.com/kristof-mattei/twistlock/pull/86) ([`afe580b`](https://github.com/kristof-mattei/twistlock/commit/afe580ba19e4bd171181f50334b07128f2a796a3))
 ## [0.0.1] - 2026-04-17
 
 ### 🚀 Features
@@ -364,8 +392,8 @@
 - Add username & PR by [Kristof Mattei](https://github.com/kristof-mattei) ([`e20ac88`](https://github.com/kristof-mattei/twistlock/commit/e20ac88c0fa5c191e6f82a3e292060074a7acbb6))
 - Prerelease types by [Kristof Mattei](https://github.com/kristof-mattei) ([`c27ba7c`](https://github.com/kristof-mattei/twistlock/commit/c27ba7c358bec30b3332520cd8aca88b73dafebf))
 - Remove crane by [Kristof Mattei](https://github.com/kristof-mattei) ([`073ba68`](https://github.com/kristof-mattei/twistlock/commit/073ba68f70d54c2adebaa489958e9527f20b6c9f))
-- Initial copy over + filters structure by [Kristof Mattei](https://github.com/kristof-mattei) ([`529387d`](https://github.com/kristof-mattei/twistlock/commit/529387dcb03fd07b397b62029b9d9edd3493f402))
-- Merge diverged client & daemon code by [Kristof Mattei](https://github.com/kristof-mattei) ([`b33fb2c`](https://github.com/kristof-mattei/twistlock/commit/b33fb2cadbc06986617c70566d5ba6d037b52dce))
+- Initial copy over + filters structure by [Kristof Mattei](https://github.com/kristof-mattei) in [#56](https://github.com/kristof-mattei/twistlock/pull/56) ([`529387d`](https://github.com/kristof-mattei/twistlock/commit/529387dcb03fd07b397b62029b9d9edd3493f402))
+- Merge diverged client & daemon code by [Kristof Mattei](https://github.com/kristof-mattei) in [#57](https://github.com/kristof-mattei/twistlock/pull/57) ([`b33fb2c`](https://github.com/kristof-mattei/twistlock/commit/b33fb2cadbc06986617c70566d5ba6d037b52dce))
 
 ### 🐛 Bug Fixes
 
@@ -705,12 +733,12 @@
 - Use skopeo to copy the image, as buildx wrapped the image in an OCI image index by [Kristof Mattei](https://github.com/kristof-mattei) ([`7c179a2`](https://github.com/kristof-mattei/twistlock/commit/7c179a2ac1aeda46e08cb54383d904aed5dc5c8b))
 - Allow recover from failed publish by [Kristof Mattei](https://github.com/kristof-mattei) ([`4a6232d`](https://github.com/kristof-mattei/twistlock/commit/4a6232df706f61d1ea6bd7e74262ed468bf8d2aa))
 - We can now release without having ANY tags on the repo by [Kristof Mattei](https://github.com/kristof-mattei) ([`80cbc44`](https://github.com/kristof-mattei/twistlock/commit/80cbc44189bf721637640dbf7257f852ca82f877))
-- Make fields public by [Kristof Mattei](https://github.com/kristof-mattei) ([`ea2bf09`](https://github.com/kristof-mattei/twistlock/commit/ea2bf09a8952297e16795767fb9a9506cb89a0d6))
-- Container networks also for list container output by [Kristof Mattei](https://github.com/kristof-mattei) ([`62c79c7`](https://github.com/kristof-mattei/twistlock/commit/62c79c779cda4ffa71203029b42fa4b52a7d2959))
-- Rename to match API by [Kristof Mattei](https://github.com/kristof-mattei) ([`a595d79`](https://github.com/kristof-mattei/twistlock/commit/a595d79576bcfd297153b48fb1e66a4acb24889f))
-- Build on windows by [Kristof Mattei](https://github.com/kristof-mattei) ([`806274b`](https://github.com/kristof-mattei/twistlock/commit/806274bbff3cfb88f1fcda8d7f019e669b82ab8a))
-- Gate Socket, doesn't work on Windows by [Kristof Mattei](https://github.com/kristof-mattei) ([`b2ba7fa`](https://github.com/kristof-mattei/twistlock/commit/b2ba7fa54905a785622e6e276330783645d3d334))
-- Disable plugins by [Kristof Mattei](https://github.com/kristof-mattei) ([`3725751`](https://github.com/kristof-mattei/twistlock/commit/37257510cce405e0426a57c6e76ec53d73454c91))
+- Make fields public by [Kristof Mattei](https://github.com/kristof-mattei) in [#76](https://github.com/kristof-mattei/twistlock/pull/76) ([`ea2bf09`](https://github.com/kristof-mattei/twistlock/commit/ea2bf09a8952297e16795767fb9a9506cb89a0d6))
+- Container networks also for list container output by [Kristof Mattei](https://github.com/kristof-mattei) in [#77](https://github.com/kristof-mattei/twistlock/pull/77) ([`62c79c7`](https://github.com/kristof-mattei/twistlock/commit/62c79c779cda4ffa71203029b42fa4b52a7d2959))
+- Rename to match API by [Kristof Mattei](https://github.com/kristof-mattei) in [#77](https://github.com/kristof-mattei/twistlock/pull/77) ([`a595d79`](https://github.com/kristof-mattei/twistlock/commit/a595d79576bcfd297153b48fb1e66a4acb24889f))
+- Build on windows by [Kristof Mattei](https://github.com/kristof-mattei) in [#80](https://github.com/kristof-mattei/twistlock/pull/80) ([`806274b`](https://github.com/kristof-mattei/twistlock/commit/806274bbff3cfb88f1fcda8d7f019e669b82ab8a))
+- Gate Socket, doesn't work on Windows by [Kristof Mattei](https://github.com/kristof-mattei) in [#80](https://github.com/kristof-mattei/twistlock/pull/80) ([`b2ba7fa`](https://github.com/kristof-mattei/twistlock/commit/b2ba7fa54905a785622e6e276330783645d3d334))
+- Disable plugins by [Kristof Mattei](https://github.com/kristof-mattei) in [#84](https://github.com/kristof-mattei/twistlock/pull/84) ([`3725751`](https://github.com/kristof-mattei/twistlock/commit/37257510cce405e0426a57c6e76ec53d73454c91))
 
 ### 🧪 Testing
 
@@ -742,8 +770,8 @@
 - *(ci)* Use skopeo wherever possible by [Kristof Mattei](https://github.com/kristof-mattei) ([`50a6786`](https://github.com/kristof-mattei/twistlock/commit/50a678665fd200021293e938c0b493891077a5ef))
 - *(ci)* Scout for visualizing cves etc by [Kristof Mattei](https://github.com/kristof-mattei) ([`2fe6e06`](https://github.com/kristof-mattei/twistlock/commit/2fe6e06ada42423eeacec95be6a29ccbd3806068))
 - *(ci)* Username is not secret by [Kristof Mattei](https://github.com/kristof-mattei) ([`7d168f4`](https://github.com/kristof-mattei/twistlock/commit/7d168f446d7bbdabaf2bd58c2818af2a65b07c41))
-- *(ci)* Restore ability to do prerelease versions by [Kristof Mattei](https://github.com/kristof-mattei) ([`7c5b0ea`](https://github.com/kristof-mattei/twistlock/commit/7c5b0ea895c5e92aa3c69fec62e3a7156f2ca183))
-- *(ci)* Allow re-release pre-release without having to add features by [Kristof Mattei](https://github.com/kristof-mattei) ([`657a7db`](https://github.com/kristof-mattei/twistlock/commit/657a7db145169f1dd3cd17b587324fae32ec4d04))
+- *(ci)* Restore ability to do prerelease versions by [Kristof Mattei](https://github.com/kristof-mattei) in [#50](https://github.com/kristof-mattei/twistlock/pull/50) ([`7c5b0ea`](https://github.com/kristof-mattei/twistlock/commit/7c5b0ea895c5e92aa3c69fec62e3a7156f2ca183))
+- *(ci)* Allow re-release pre-release without having to add features by [Kristof Mattei](https://github.com/kristof-mattei) in [#50](https://github.com/kristof-mattei/twistlock/pull/50) ([`657a7db`](https://github.com/kristof-mattei/twistlock/commit/657a7db145169f1dd3cd17b587324fae32ec4d04))
 - *(fmt)* Fmt by [Kristof Mattei](https://github.com/kristof-mattei) ([`f7b0a11`](https://github.com/kristof-mattei/twistlock/commit/f7b0a1189c2e2b834199e2fc876b95aa63c8a246))
 - *(release)* Release v1.5.0 by rust\-seed\-release\[bot\] ([`5504d10`](https://github.com/kristof-mattei/twistlock/commit/5504d10df91b765fac320a1ae903bc761017728c))
 - *(release)* Release 0.0.1 by rust\-seed\-release\[bot\] ([`a075d2d`](https://github.com/kristof-mattei/twistlock/commit/a075d2d69cd0202de3d42c8a888ca14b49e0051f))
@@ -1071,7 +1099,7 @@
 - Cleanup by [Kristof Mattei](https://github.com/kristof-mattei) ([`62c66fb`](https://github.com/kristof-mattei/twistlock/commit/62c66fb3fe2acaafae752696624ac052a083987b))
 - Cleanup by [Kristof Mattei](https://github.com/kristof-mattei) ([`b108206`](https://github.com/kristof-mattei/twistlock/commit/b1082067cb7cf530b155846a1cf8fb50b71693ac))
 - Fmt by [Kristof Mattei](https://github.com/kristof-mattei) ([`71bddcf`](https://github.com/kristof-mattei/twistlock/commit/71bddcffa819e44dad29412d1bb6b465f7b0103e))
-- Endpoints by [Kristof Mattei](https://github.com/kristof-mattei) ([`2881ac3`](https://github.com/kristof-mattei/twistlock/commit/2881ac3640ee689fcf1eaf495cdac4a068a1ca9b))
-- Remove leftover docker client by [Kristof Mattei](https://github.com/kristof-mattei) ([`e0358e9`](https://github.com/kristof-mattei/twistlock/commit/e0358e97ae39c2302eab3e1268ab15ddf05b1884))
-- Restructure, move docker/* level up by [Kristof Mattei](https://github.com/kristof-mattei) ([`359f50d`](https://github.com/kristof-mattei/twistlock/commit/359f50dc005acbf7dc4496576c1f2a1db94fe3af))
+- Endpoints by [Kristof Mattei](https://github.com/kristof-mattei) in [#58](https://github.com/kristof-mattei/twistlock/pull/58) ([`2881ac3`](https://github.com/kristof-mattei/twistlock/commit/2881ac3640ee689fcf1eaf495cdac4a068a1ca9b))
+- Remove leftover docker client by [Kristof Mattei](https://github.com/kristof-mattei) in [#67](https://github.com/kristof-mattei/twistlock/pull/67) ([`e0358e9`](https://github.com/kristof-mattei/twistlock/commit/e0358e97ae39c2302eab3e1268ab15ddf05b1884))
+- Restructure, move docker/* level up by [Kristof Mattei](https://github.com/kristof-mattei) in [#83](https://github.com/kristof-mattei/twistlock/pull/83) ([`359f50d`](https://github.com/kristof-mattei/twistlock/commit/359f50dc005acbf7dc4496576c1f2a1db94fe3af))
 <!-- generated by git-cliff -->
