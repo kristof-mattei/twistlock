@@ -10,6 +10,7 @@ cliffignore
 ctarget
 deque
 docsrs
+doctests
 dorny
 dtask
 dtrue
